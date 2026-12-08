@@ -1,0 +1,39 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Runtime & generated files
+temp/
+outputs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.csv
+*.json
+
+# Models (downloaded weights)
+models/*.pt
+
+# IDE, Agent & OS
+.agents/
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.pytest_cache/
+
+# Secrets & logs
+.env
+.env.*
+*.log
+*.key
+*.pem
